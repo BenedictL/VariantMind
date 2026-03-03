@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Output / Data Files
+*.html
+*.vcf
+*.zip
+*.txt
+!requirements.txt
+!PROJECT_INFO.md
+
+# Debug / Temporary Scripts
+debug_*.py
+test_*.py
+explore_*.py
+fetch_rich.py
+find_dbnsfp.py
+truncate_vcf.py
+zip_project.py
+annotator_debug.txt
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
