@@ -14,7 +14,7 @@ env/
 *.zip
 *.txt
 !requirements.txt
-!PROJECT_INFO.md
+PROJECT_INFO.md
 
 # Debug / Temporary Scripts
 debug_*.py
